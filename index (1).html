@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | BrightDesk (demo)</title>
+<style>
+:root{--bg:#f3f6f4;--ink:#17302b;--brand:#2b4acb;--pop:#ffd23f;--card:#fff;--line:#c9d6d0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#10201c;--ink:#e6efeb;--brand:#9db0ff;--pop:#ffd23f;--card:#182d28;--line:#32514a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Trebuchet MS",Verdana,sans-serif;background:var(--bg);color:var(--ink)}
+main,header,footer{max-width:760px;margin:auto;padding:20px}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+a{color:var(--brand)}
+h1{font:700 2.4rem/1.15 Georgia,serif;border-left:12px solid var(--pop);padding-left:16px}
+h2{font-family:Georgia,serif;margin-top:40px;border-bottom:2px solid var(--line)}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+details{background:var(--card);padding:10px 14px;margin-bottom:8px;border:1px solid var(--line)}
+summary{font-weight:700;cursor:pointer}
+.chat{display:inline-block;background:var(--pop);color:#17302b;padding:10px 18px;font-weight:700;text-decoration:none}
+.hero{background:#17245c;color:#fff;padding:40px 28px;border-bottom:8px solid var(--pop)}
+.hero h1{margin:0 0 12px;border:0;padding:0;font-size:2.6rem}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:28px}
+.links a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--brand);padding:16px;text-decoration:none;color:var(--ink)}
+.links a:hover,.links a:focus{border-color:var(--brand)}
+.links b{display:block;color:var(--brand);font-size:1.15rem}
+</style>
+</head>
+<body>
+<header>
+<strong><a href="index.html">BrightDesk</a></strong>
+<nav><a href="plans.html">Plans</a><a href="policies.html">Policies</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<div class="hero">
+<h1>Welcome to BrightDesk</h1>
+<p>Helpdesk, application and network support for growing businesses in India.</p>
+<a class="chat" href="http://127.0.0.1:5000" target="_blank">Chat with support</a>
+</div>
+<ul class="links">
+<li><a href="plans.html"><b>Plans</b>Compare prices and support hours.</a></li>
+<li><a href="policies.html"><b>Policies</b>Response times, refunds and security.</a></li>
+<li><a href="faq.html"><b>FAQs</b>Passwords, VPN access and tickets.</a></li>
+<li><a href="contact.html"><b>Contact</b>Reach our support team.</a></li>
+</ul>
+<p><small>BrightDesk here is a fictional company created for testing.</small></p>
+</main>
+<footer><small>Demo website. BrightDesk as described here, its plans and policies are made up.</small></footer>
+</body>
+</html>
