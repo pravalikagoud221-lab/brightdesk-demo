@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrightDesk: IT support services (demo company)</title>
+<style>
+:root{--bg:#f3f6f4;--ink:#17302b;--brand:#2b4acb;--pop:#ffd23f;--card:#fff;--line:#c9d6d0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#10201c;--ink:#e6efeb;--brand:#9db0ff;--pop:#ffd23f;--card:#182d28;--line:#32514a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Trebuchet MS",Verdana,sans-serif;background:var(--bg);color:var(--ink)}
+main,header,footer{max-width:760px;margin:auto;padding:20px}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+a{color:var(--brand)}
+h1{font:700 2.4rem/1.15 Georgia,serif;border-left:12px solid var(--pop);padding-left:16px}
+h2{font-family:Georgia,serif;margin-top:40px;border-bottom:2px solid var(--line)}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+details{background:var(--card);padding:10px 14px;margin-bottom:8px;border:1px solid var(--line)}
+summary{font-weight:700;cursor:pointer}
+.chat{display:inline-block;background:var(--pop);color:#17302b;padding:10px 18px;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+<strong>BrightDesk</strong>
+<nav><a href="#plans">Plans</a><a href="#policies">Policies</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<h1>IT support for growing businesses</h1>
+<p>BrightDesk is a fictional company created for testing. We provide helpdesk, application and network support to businesses in India.</p>
+<p><a class="chat" href="http://127.0.0.1:5000" target="_blank">Chat with support</a></p>
+<h2 id="plans">Support plans</h2>
+<div class="wrap"><table>
+<tr><th>Plan</th><th>Price per user per month</th><th>Support hours</th></tr>
+<tr><td>Basic</td><td>₹499</td><td>Monday to Friday, 9 am to 6 pm IST</td></tr>
+<tr><td>Business</td><td>₹899</td><td>Monday to Saturday, 8 am to 8 pm IST</td></tr>
+<tr><td>Premium</td><td>₹1,499</td><td>24 hours, every day</td></tr>
+</table></div>
+<h2 id="policies">Policies</h2>
+<h3>Response times</h3>
+<div class="wrap"><table>
+<tr><th>Priority</th><th>Example</th><th>First response</th><th>Target resolution</th></tr>
+<tr><td>Critical</td><td>Whole system down</td><td>30 minutes</td><td>4 hours</td></tr>
+<tr><td>High</td><td>A team cannot work</td><td>2 hours</td><td>8 hours</td></tr>
+<tr><td>Normal</td><td>One user affected</td><td>8 business hours</td><td>3 business days</td></tr>
+</table></div>
+<p>Critical issues are covered around the clock only on the Premium plan. On other plans, response times count within support hours.</p>
+<h3>Cancellations and refunds</h3>
+<p>Cancel with 30 days written notice. Annual plans cancelled early are refunded for unused full months, less a 10% fee. Monthly fees are not refunded.</p>
+<h3>Security</h3>
+<p>Our engineers never ask for your password. Report a suspected security breach as Critical.</p>
+<h2 id="faq">FAQs</h2>
+<details open><summary>How do I reset my password?</summary><p>Select "Forgot password" on your company sign-in page. If the email does not arrive in 10 minutes, raise a ticket.</p></details>
+<details open><summary>How do I request VPN access?</summary><p>Raise a ticket with your manager's approval. Access is set up within 1 business day.</p></details>
+<details open><summary>How do I check my ticket status?</summary><p>Reply to your ticket email or ask support with your ticket number.</p></details>
+<details open><summary>Do you repair laptops?</summary><p>We diagnose laptop problems. Hardware repairs go to the manufacturer or an approved vendor.</p></details>
+<details open><summary>Is there a free trial?</summary><p>Yes, 14 days on the Business plan for up to 10 users.</p></details>
+<h2 id="contact">Contact</h2>
+<p>Email: support@example.com<br>Critical issues on Premium: raise a ticket marked Critical at any time.</p>
+</main>
+<footer><small>Demo website. BrightDesk as described here, its plans and policies are made up.</small></footer>
+</body>
+</html>
